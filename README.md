@@ -1,4 +1,4 @@
-Plant Co. – Quantity Performance 2024
+# Plant Co. – Quantity Performance 2024
 
 ## Overview
 A Power BI dashboard analysing 2024 sales performance versus the prior year (PYTD), focused on **Quantity, Sales, and Gross Profit %**. The model is built on a clean star schema with measures for **YTD, PYTD, YTD vs PYTD, GP%, and Value YTD**.
